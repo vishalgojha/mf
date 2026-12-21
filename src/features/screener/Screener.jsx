@@ -21,8 +21,8 @@ import {
   Select,
   InputLabel,
   FormControl,
-  RefreshIcon,
 } from "@mui/material";
+import RefreshIcon from "@mui/icons-material/Refresh";
 import { useEffect, useState } from "react";
 
 const DEFAULT_SYMBOLS =
